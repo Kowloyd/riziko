@@ -1,0 +1,310 @@
+# MONO/POLY X factory bank source. One preset per line:  Name | tags | tokens   (grammar: Tools/build_factory_bank.py)
+[Classic Mono/Poly | ORIGINAL DNA]
+Four Saws | lead,unison | o=saw8:t-4,saw8:t5,saw8:t-9,saw8:t8 fa=2600,.25,.25,.6,.2 e1=.004,.5,.9,.2 e2=.01,.9,.4,.3 v=mono ag=v.6 rev=plate,.4,.4,.12
+Octave Stack | bass,lead | o=saw16,saw8,sq8:l.6,saw4:l.4 dt=.25 fa=1400,.35,.35,.6,.25 e1=.003,.6,.8,.18 e2=.003,.45,.25,.2 v=mono
+Share The Load | poly,share | o=saw8,saw8:t6,pu8:w.3,pu8:w.3:t-6 fa=1900,.2,.3,.7,.15 e1=.02,.8,.8,.35 e2=.06,.9,.45,.4 v=share cho=classic,.5,.5,.4
+Four Voices Four Colours | poly,rotating | o=saw8,sq8:l.7,tri4:l.9,pu16:w.2:l.7 fa=3000,.2,.2,.8,.1 e1=.004,.7,.5,.4 e2=.004,.6,.3,.4 v=cpoly dly=analog,1/8.,.35,.5,.2
+Panel At Noon | init,poly | o=pu8:w.5:l.7,pu8:w.5:l.7,pu8:w.5:l.7,pu8:w.5:l.7 fa=1200,.5,.25,.5,.1 e1=.005,.5,.5,.1 e2=.005,.5,.5,.1 v=cpoly
+One Finger Minor | chord,stab | o=saw8,saw8,saw8,saw8 v=cchord ch=3,7,10 fa=1100,.4,.45,.4,.2 e1=.003,.5,.4,.3 e2=.003,.35,.1,.3 dly=analog,1/8.,.45,.4,.25
+Fifths In The Fog | chord,drone | o=saw16,saw8,pu8:w.35:m.4,tri4:l.6 v=cchord ch=7,12,19 fa=700,.45,.2,.3,.1 e1=.6,2,.9,1.4 e2=1.2,3,.5,2 l2=tri,.18 rev=hall,.6,.4,.3
+Bagpipe Hold | drone,hold,share | o=pu8:w.2,saw8:l.6,saw8:l.6,tri16 v=share fa=1800,.3,.1,.6,.2 e1=.05,1,1,.4 e2=.1,1,.8,.4 @voice_hold=1 l1=sine,5.2,.8,.4 m=l1>fine:.12
+Arc Welder | sync,lead | o=saw8:l.3,saw8,saw8:t4,saw8:t-5 v=mono sx=sync,s,0,.75,env fa=5500,.2,.15,.6,.3 e1=.003,.7,.8,.2 e2=.004,1.1,.15,.4
+Pair Of Shears | sync,double | o=saw8:l.2,pu8:w.35,saw16:l.2,saw16 v=mono sx=sync,d,0,.6,env fa=4200,.3,.2,.5,.3 e1=.003,.8,.7,.25 e2=.003,.7,.1,.3 dly=analog,1/8,.3,.6,.18
+Foundry Bell | xmod,bell | o=tri4:l.3,tri2,tri4,sq4:l.4 v=mono sx=xm,s,.55,0 fa=7000,.1,.2,.7,.05 e1=.001,2.8,0,2.2 e2=.001,1.6,0,1.5 rev=plate,.6,.3,.25
+Gong Assignment | xmod,poly | o=tri8,tri4:s5,tri8:s1,sq4:l.5 v=cpoly sx=xm,d,.7,.1 fa=3500,.35,.35,.4,.1 e1=.001,3.5,0,3 e2=.001,2.2,0,2 rev=hall,.6,.35,.3
+Shimmer Sweep | s&x,lead | o=saw8:l.4,saw4,saw8,saw4:l.6 v=mono sx=sx,s,.35,.65,env fa=6000,.2,.2,.6,.25 e1=.005,1,.8,.3 e2=.02,1.6,.1,.5 cho=dim,.4,.6,.5
+Wheel Of MG1 | sync,lfo | o=saw8:l.3,saw8,saw8:t7,pu4:w.3:l.5 v=mono sx=sync,s,0,.55,lfo l1=tri,.35 fa=4500,.35,.1,.6,.2 e1=.01,.8,.9,.4 dly=analog,1/4,.4,.5,.2
+Trill Machine | lfo,trill | o=sq8:l.7,sq8:l.7:t5,tri4:l.6,- v=mono l1=sq,6.5 m=l1>pitch:.29 fa=2400,.3,.2,.7,.1 e1=.003,.6,.8,.15 @mod2_polarity=1
+Latch And Leave | arp | o=saw8,sq8:l.6,pu4:w.25:l.6,saw16:l.8 v=cpoly ar=up,2,1/16,.45 fa=1500,.45,.35,.6,.2 e1=.002,.25,.3,.12 e2=.002,.2,.05,.12 @arp_latch=1 dly=analog,1/8.,.4,.5,.22
+Pulse Factory | pwm,pad | o=pu8:m.7,pu8:m.7:t7,pu16:m.6,pu4:m.5:l.4 ps=l2 l2=tri,.45 v=mono fa=1600,.15,.2,.5,.05 e1=.12,1,.9,.6 e2=.3,1.4,.6,.8 cho=ens,.35,.4,.35
+Envelope PWM | pwm,lead | o=pu8:w.85:m-.8,pu8:w.85:t6,saw16:l.5,- ps=env v=mono fa=2200,.3,.3,.7,.2 e1=.003,.7,.7,.2 e2=.003,.55,.1,.25 @osc1_pwm=.8 @osc2_pwm=.75 @osc1_pw=.12 @osc2_pw=.14
+Whistling Kettle | resonance,noise | o=-,-,-,- nz=.35 v=mono fa=620,.93,.08,1,.1 e1=.08,.6,.9,.4 e2=.12,.4,.7,.4 l1=sine,5.6,.7,.5 m=l1>cutA:.03 rev=plate,.5,.3,.2
+Sine Of The Filter | resonance,lead | o=tri16:l.12,-,-,- v=mono gl=.09 fa=262,.92,0,1,0 e1=.004,.8,.9,.25 l1=sine,5.3,.9,.4 m=l1>cutA:.02 dly=tape,1/4,.45,.5,.25
+Storm Front | noise,fx | o=saw16:l.15,-,-,- nz=1 v=mono fa=420,.55,.2,.2,.2 e1=1.2,3,.7,3 e2=2.5,4,.3,4 l1=smooth,.6 m=l1>cutA:.3 rev=hall,.8,.3,.35
+Brass Desk | brass,unison | o=saw8:t-5,saw8:t5,saw8:t-10,saw16:l.7 v=mono fa=520,.15,.42,.6,.25 e1=.035,.6,.85,.2 e2=.07,.5,.55,.25 l1=sine,5,.8,.5 m=l1>pitch:.07
+Reed Organ | poly,organ | o=pu8:w.15:l.7,pu8:w.15:l.7,pu8:w.15:l.7,pu8:w.15:l.7 v=cpoly fa=2600,.1,.05,.8,0 e1=.02,.1,1,.08 cho=ens,.6,.45,.45
+Octave Dice | arp,random | o=saw16,sq8:l.7,tri4,pu2:w.3:l.5 v=cpoly ar=rnd,2,1/16,.35 fa=2100,.4,.3,.7,.15 e1=.002,.22,.2,.1 e2=.002,.18,0,.1 rev=plate,.45,.4,.18
+Tuned To Thirds | parallel,lead | o=saw8:l.8,saw8:s4:l.6,saw8:s7:l.5,tri16 v=mono gl=.05 fa=2300,.25,.25,.6,.2 e1=.004,.6,.8,.25 e2=.01,.6,.4,.3 dly=analog,1/8.,.35,.5,.2
+Auto Bend Solo | lead,glide | o=saw8,saw8:t8,sq16:l.5,- v=mono gl=.18 fa=2800,.4,.3,.7,.35 e1=.003,.6,.85,.2 e2=.005,.7,.4,.25 e3=.001,.09,0,.1,-2 l1=sine,5.8,.6,.5 m=l1>pitch:.08 dly=tape,1/8.,.4,.5,.22
+Wooden Case | bass,pluck | o=tri16,sq16:l.4,-,- v=mono fa=480,.25,.4,.5,.1 e1=.002,.45,.2,.1 e2=.002,.16,.05,.1
+Thirteen Volts | sync,bass | o=saw16:l.6,saw16,sq16:l.4,- v=mono sx=sync,s,0,.5,env fa=900,.45,.4,.4,.45 e1=.002,.4,.5,.1 e2=.002,.28,.1,.1
+Muted Quartet | poly,soft | o=tri8,tri8,tri8,tri8 v=cpoly fa=900,.2,.2,.9,.1 e1=.006,1.2,.3,.5 e2=.004,.5,.2,.4 cho=classic,.45,.4,.35
+Slow Ramp Alarm | lfo,siren | o=pu8:w.3,saw8:l.6,-,- v=mono l1=up,.8 m=l1>pitch:.7 fa=2600,.3,0,.6,.2 e1=.01,.5,1,.3 dly=analog,1/8,.5,.5,.3
+Chord Memory Ride | chord,arp | o=saw8:l.7,saw8:l.7,saw8:l.7,saw8:l.7 v=cchord ch=4,7,11 ar=up,1,1/8,.4 fa=1300,.35,.35,.4,.15 e1=.003,.3,.3,.2 e2=.003,.25,.1,.2 cho=classic,.7,.5,.4 dly=analog,1/8.,.4,.5,.2
+Bench Vibrato | lead,wave | o=tri8,tri8:t4,sq4:l.15,- v=mono gl=.06 fa=3200,.05,0,.8,.05 e1=.03,.5,.9,.25 l1=tri,5.4,.6,.35 m=l1>pitch:.1 rev=plate,.45,.4,.2
+Calliope Steam | organ,noise | o=sq4:l.6,tri4,sq2:l.25,- nz=.18 v=share fa=3800,.35,.1,.9,.1 e1=.03,.3,.8,.12 l1=sine,6.4 m=l1>fine:.15 rev=room,.5,.3,.2
+Unstable Alliance | xmod,lead | o=saw8:l.5,sq8:l.8,saw8:t9:l.6,- v=mono sx=xm,s,.32,.2,env fa=2500,.35,.3,.7,.3 e1=.003,.7,.7,.2 e2=.003,.5,.15,.3 ag=a.6
+Metal Shed | xmod,perc | o=sq8:l.3,sq4:l.8,sq8:s6:l.3,sq4:s1:l.8 v=mono sx=xm,d,.8,.3,env fa=4800,.3,.3,.5,.3 e1=.001,.28,0,.2 e2=.001,.12,0,.1 rev=room,.4,.4,.25
+Two Plus Two | share,duo | o=pu8:m.5,pu8:m.5:t6,saw8,saw8:t-6 v=share fa=1500,.3,.3,.6,.15 e1=.01,.8,.6,.4 e2=.02,.7,.3,.4 l2=tri,.6 dly=analog,1/4,.35,.5,.2
+Falling Fifth | lead,decay | o=saw8,saw8:s-5:l.7,saw16:l.6,- v=mono fa=1700,.5,.4,.6,.3 e1=.002,1.4,0,.8 e2=.002,1.1,0,.8 dly=analog,1/8.,.5,.45,.3
+Growl Permit | bass,xmod | o=saw16,pu16:w.3,-,- v=mono sx=xm,s,.22,0 fa=700,.4,.4,.5,.5,.2 e1=.002,.5,.7,.12 e2=.004,.35,.2,.12
+Negative Contour | poly,reverse | o=saw8,saw8,saw8,saw8 v=cpoly fa=5200,.35,-.45,.5,.15 e1=.004,1.5,.7,.6 e2=.4,1.2,.2,.6 cho=classic,.4,.5,.4
+Slate Clav | poly,funk | o=pu8:w.14,pu8:w.14,pu8:w.14,pu8:w.14 v=cpoly fa=1500,.4,.35,.8,.25 e1=.001,.5,.05,.06 e2=.001,.18,.1,.06
+Double Up Hold | drone,hold | o=saw8:t-3,saw8:t4,saw8:t-7,saw8:t9 v=cpoly @voice_hold=1 fa=850,.45,.1,.5,.2 e1=.3,1,1,2 l2=tri,.1 m=l2>cutA:.2 rev=hall,.65,.4,.28
+Bend Only Mine | lead,performance | o=saw8,saw8:l.6,saw8:l.6:s7,saw16:l.6 v=mono fa=2700,.3,.25,.6,.2 e1=.004,.7,.8,.25 @bend_range=0 m=bend>slave:.65 dly=analog,1/8.,.35,.5,.2
+Submarine Watch | sonar,fx | o=tri4,-,-,- v=mono fa=1300,.8,.3,.9,.1 e1=.001,1.1,0,1.2 e2=.001,.3,0,.3 dly=tape,1/4,.65,.35,.4 rev=hall,.8,.4,.35
+Fanfare Rank | brass,poly | o=saw8,saw8,saw8,saw8 v=cpoly dt=.1 fa=650,.12,.4,.8,.2 e1=.03,.7,.8,.25 e2=.06,.5,.5,.3 rev=hall,.45,.4,.18
+Tape Leader | lead,lofi | o=sq8:l.7,tri8,-,- v=mono gl=.07 fa=2000,.15,.1,.7,.3,.3 e1=.01,.6,.8,.3 ag=a.8 dly=tape,1/8.,.5,.35,.3
+Ribbon Cello | strings,solo | o=saw8,pu8:w.4:m.3,saw16:l.35,- ps=l2 v=mono gl=.08 fa=1100,.2,.15,.6,.15 e1=.09,.8,.85,.3 e2=.12,.7,.6,.3 l1=sine,5.1,1,.4 m=l1>pitch:.08 rev=plate,.5,.4,.22
+Ticker Tape | arp,perc | o=pu2:w.2:l.7,sq4:l.7,pu2:w.4:l.7,tri4 v=cpoly ar=ud,2,1/32,.3 fa=2600,.5,.25,.8,.1 e1=.001,.09,0,.05 e2=.001,.06,0,.05 dly=dig,1/8.,.4,.7,.2
+Ladder To Mars | resonance,sweep | o=saw16,saw8,saw8:t9,sq16:l.5 v=mono fa=120,.68,.7,.3,.25 e1=.01,1,1,1.5 e2=3.5,4,.1,2.5 dly=analog,1/4.,.45,.5,.25 rev=hall,.6,.4,.2
+Four Track Demo | poly,lofi | o=pu8:w.4,saw8:l.8,pu8:w.25,saw8:l.8 v=share fa=1700,.2,.25,.6,.35,.25 e1=.005,.8,.6,.3 e2=.004,.5,.3,.3 ag=a.9 cho=classic,.9,.6,.5
+Service Bench Tone | tuning,pure | o=tri8,-,-,- v=mono fa=900,0,0,1,0 e1=.005,.1,1,.05 ag=c mw=0
+[Vintage Bass | ORIGINAL DNA]
+Freight Line | bass,fat | o=saw16,saw16:t7,sq16:l.5,saw8:l.4 v=mono fa=380,.3,.42,.4,.35 e1=.002,.5,.75,.12 e2=.002,.35,.2,.12
+Rubber Union | bass,round | o=tri16,sq16:l.35,-,- v=mono gl=.03 fa=420,.35,.3,.6,.2 e1=.003,.4,.6,.1 e2=.003,.22,.1,.1
+Black Knob | bass,resonant | o=saw16,-,-,- v=mono tr=s gl=.05 fa=300,.62,.5,.5,.4,.2 e1=.002,.3,.4,.08 e2=.002,.19,0,.08
+Sub Station | bass,sub | o=tri16,tri16:l.6:s12,-,- v=mono fa=260,.1,.12,.4,.3,.2 e1=.004,.5,.95,.12
+Pick And Shovel | bass,pluck | o=pu16:w.25,saw16:l.6,-,- v=mono fa=520,.25,.48,.5,.3 e1=.001,.6,.15,.09 e2=.001,.1,.05,.09
+Motor City Relay | bass,funk | o=saw16,pu8:w.35:l.5,-,- v=mono fa=600,.45,.36,.6,.3 e1=.001,.28,.3,.07 e2=.001,.14,.05,.07 m=vel>cutA:.18
+Copper Coil | bass,sync | o=saw16:l.5,saw16,-,- v=mono sx=sync,s,0,.42,env fa=1100,.3,.25,.4,.3 e1=.002,.5,.5,.1 e2=.002,.4,.1,.1
+Diesel Idle | bass,rough | o=saw16,saw16:t12,pu16:w.3:t-10,- v=mono sx=xm,s,.12,0 fa=520,.35,.25,.4,.6,.4 e1=.004,.6,.9,.15 ag=a.7
+Low Tide | bass,slow | o=saw16,saw16:t5,tri16,- v=mono fa=160,.35,.4,.3,.2 e1=.02,1,.9,.4 e2=.35,1.2,.3,.5
+Square Deal | bass,hollow | o=sq16,sq8:l.4,-,- v=mono fa=750,.2,.3,.6,.15 e1=.002,.4,.5,.08 e2=.002,.2,.2,.08
+Seventy Six Hertz | bass,octave | o=saw16,saw8:l.8,-,- v=mono fa=650,.35,.35,.5,.3 e1=.002,.35,.45,.08 e2=.002,.22,.1,.08 sq=1/8:0,12~,0,12,0,12~,0,12 @seq_on=0
+Nightshift Eighths | bass,sequence | o=saw16,sq16:l.5,-,- v=mono sq=1/8:0,0,0,0!,0,0,3,-2 fa=420,.4,.4,.5,.3 e1=.002,.3,.4,.07 e2=.002,.16,.05,.07
+Acid Rainwater | bass,acid,sequence | o=saw16,-,-,- v=mono tr=s sq=1/16:0,0,12~,0,3~,0!,x,10,0~,12,0,x,7~,5!,0,-2 fa=340,.66,.48,.4,.35,.2 e1=.002,.3,.5,.05 e2=.002,.17,0,.05 dly=dig,1/8.,.3,.6,.14
+Pedal Sixteen | bass,organ | o=tri16,sq16:l.2,tri8:l.5,- v=mono fa=900,0,.05,.6,.1 e1=.006,.2,1,.07 rev=room,.4,.4,.12
+Slab | bass,unison | o=saw16,saw16,-,- v=uni u=4,.35,.25 fa=520,.25,.35,.4,.35 e1=.002,.6,.7,.12 e2=.002,.3,.25,.12
+Wire Brush | bass,noise | o=sq16,saw16:l.5,-,- nz=.12 v=mono fa=700,.3,.38,.5,.4 e1=.001,.25,.25,.06 e2=.001,.09,.05,.06
+Fretless Thought | bass,glide | o=tri16,saw16:l.3,-,- v=mono gl=.11 tr=s fa=560,.3,.22,.6,.15 e1=.015,.8,.7,.18 e2=.02,.5,.4,.2 l1=sine,4.8,.7,.5 m=l1>pitch:.06 cho=classic,.4,.35,.3
+Tin Roof | bass,bright | o=pu16:w.12,pu16:w.2:t6,-,- v=mono fa=2100,.3,.25,.6,.35 e1=.001,.5,.5,.08 e2=.001,.3,.2,.08
+Heavy Goods | bass,dual filter | o=saw16,saw16:t8,sq16:l.6,- v=mono fa=300,.4,.4,.4,.5 fb=hp12,90,.45,0,0 bl=.6 rt=ser e1=.002,.5,.7,.1 e2=.002,.3,.15,.1
+Coal Hopper | bass,drive | o=saw16,pu16:w.4,-,- v=mono fa=480,.3,.35,.5,.8,.5 e1=.002,.4,.6,.1 e2=.002,.2,.15,.1 drv=tube,.45,.45,.8
+Hollow Log | bass,perc | o=tri16,-,-,- v=mono fa=1200,.1,.1,.6,.2 e1=.001,.32,0,.1 e3=.001,.035,0,.05,14
+Kettle Bottom | bass,resonant | o=sq16:l.5,-,-,- v=mono fa=110,.78,.22,1,.1 e1=.002,.7,.4,.15 e2=.002,.12,.1,.1
+Pulse Pump | bass,pwm | o=pu16:m.75,pu16:m.6:t9,-,- ps=l2 l2=tri,1.1 v=mono fa=650,.25,.3,.5,.25 e1=.003,.5,.7,.1 e2=.003,.3,.2,.1
+Upright Machine | bass,acoustic | o=tri16,saw16:l.4,-,- nz=.05 v=mono fa=640,.12,.28,.6,.1 e1=.002,.9,.05,.12 e2=.001,.28,.05,.1 rev=room,.3,.5,.1
+Fifth Wheel | bass,power | o=saw16,saw16:s7:l.7,saw16:t9,- v=mono fa=460,.3,.4,.4,.45 e1=.002,.5,.7,.12 e2=.002,.28,.15,.12
+Gate Keeper | bass,arp | o=saw16,sq8:l.5,-,- v=mono ar=up,2,1/16,.4 ax=XxxxXxxx fa=480,.45,.4,.5,.3 e1=.001,.2,.3,.05 e2=.001,.12,0,.05
+Sleeping Transformer | bass,hum | o=tri16,sq16:l.15,saw8:l.08,- v=mono fa=1000,.05,0,.4,.4,.3 e1=.05,.5,1,.3 l3=sine,1.1 m=l3>amp:.12 ag=a.6
+Short Circuit | bass,xmod | o=sq16,sq16:s1,-,- v=mono sx=xm,s,.45,.15,env fa=900,.3,.35,.5,.4 e1=.001,.22,.2,.06 e2=.001,.11,0,.06
+Slow Freight | bass,swell | o=saw16:t-7,saw16:t7,sq16:l.4,saw8:l.3 v=mono fa=200,.3,.5,.3,.3 e1=.03,.8,.9,.3 e2=.18,.9,.2,.3 rev=room,.5,.5,.1
+Snap Fastener | bass,click | o=pu16:w.4,tri16,-,- v=mono fa=900,.15,.5,.5,.2 e1=.001,.18,0,.05 e2=.001,.035,0,.04
+Reverse Osmosis | bass,inverted | o=saw16,saw16:t6,-,- v=mono fa=1800,.4,-.4,.4,.3 e1=.002,.6,.8,.12 e2=.002,.4,.2,.1
+Twin Exhaust | bass,duo | o=saw16,sq16:l.6,saw16,sq8:l.5 v=duo fa=450,.35,.38,.5,.35 e1=.002,.4,.6,.1 e2=.002,.22,.15,.1 @stereo_dist=.35
+Deep Freeze | bass,chorus | o=saw16,saw16:t10,-,- v=mono fa=700,.2,.25,.5,.2 e1=.003,.7,.6,.15 e2=.003,.4,.3,.15 cho=dim,.35,.6,.5
+Kick The Case | bass,drum | o=tri16,-,-,- nz=.04 v=mono fa=2400,.05,.15,.4,.4 e1=.001,.4,0,.15 e3=.001,.05,0,.05,30 drv=soft,.35,.6,.7
+Two Stage Rocket | bass,wobble | o=saw16,pu16:w.3,-,- v=mono l1=tri,1,0,0,1/8 m=l1>cutA:.32 fa=520,.5,.1,.4,.4 e1=.004,.5,.9,.12
+Ring Road | bass,ring | o=sq16,saw16:s12:l.6,-,- v=mono mx=1>2:ring:.8 fa=1000,.3,.35,.5,.3 e1=.002,.4,.5,.1 e2=.002,.2,.1,.1
+Velvet Rope | bass,soft | o=tri16,tri16:t6,pu16:w.3:l.2,- v=mono gl=.04 fa=380,.15,.2,.5,.1 e1=.008,.8,.8,.2 e2=.01,.5,.4,.2 cho=classic,.3,.3,.25
+Overtime | bass,sequence,ratchet | o=saw16,sq16:l.4,-,- v=mono sq=1/16:0!,0,x,0,12*2,x,0,0,0!,x,-2,0,3*3,0,x,5 fa=440,.5,.42,.4,.35 e1=.001,.18,.25,.05 e2=.001,.1,0,.05
+Brown Paper | bass,lofi | o=saw16,tri16,-,- v=mono fa=340,.2,.25,.4,.5,.6 e1=.004,.5,.7,.12 ag=a.9 drv=trans,.25,.3,.7
+Undertow | bass,split filter | o=saw16,saw16:t5,sq16:l.6,pu8:w.2:l.3 v=mono rt=spl bl=.5 fa=280,.3,.35,.4,.3 fb=bp12,900,.4,.2,.5 e1=.003,.6,.7,.15 e2=.003,.4,.2,.15
+[Vintage Leads | ORIGINAL DNA]
+Marble Arch | lead,classic | o=saw8,saw8:t6,-,- v=mono gl=.07 fa=2900,.3,.3,.7,.3 e1=.004,.6,.85,.2 e2=.01,.7,.4,.25 l1=sine,5.6,.5,.4 m=l1>pitch:.08 dly=analog,1/8.,.35,.5,.2
+Square Lantern | lead,hollow | o=sq8,sq8:t5:l.7,-,- v=mono gl=.05 fa=2400,.15,.15,.7,.1 e1=.006,.5,.9,.2 l1=sine,5.2,.7,.4 m=l1>pitch:.08 dly=tape,1/4,.3,.5,.2
+Screamer Permit | lead,sync | o=saw8:l.2,saw8,-,- v=mono gl=.04 sx=sync,s,0,.85,env fa=8000,.1,.1,.6,.4,.3 e1=.002,.6,.9,.18 e2=.03,.9,.25,.3 drv=tube,.3,.7,.6 dly=analog,1/8.,.35,.6,.2
+Porcelain Flute | lead,flute | o=tri8,tri4:l.15,-,- nz=.04 v=mono fa=2200,.05,.12,.8,0 e1=.045,.4,.85,.15 e2=.03,.2,.5,.15 l1=sine,5,.8,.6 m=l1>pitch:.06 rev=hall,.5,.4,.25
+Solo Permit 44 | lead,unison | o=saw8,saw8:t4,-,- v=uni u=6,.4,.5 gl=.06 fa=3600,.2,.2,.7,.2 e1=.004,.6,.9,.25 dly=analog,1/8.,.4,.5,.22 rev=plate,.4,.4,.12
+Talking Clock | lead,formant | o=saw8,pu8:w.3,-,- v=mono fa=900,.5,.25,.6,.2 fb=bp12,1300,.7,-.15,.4 bl=.6 rt=par e1=.005,.6,.85,.2 e2=.05,.5,.4,.25 l3=tri,2.2 m=l3>cutB:.18
+Laser Level | lead,resonant | o=saw4:l.6,-,-,- v=mono gl=.05 fa=1500,.72,.35,1,.1 e1=.002,.4,.7,.15 e2=.002,.25,.2,.15 dly=dig,1/8,.45,.7,.25
+Theremin Cabinet | lead,glide | o=tri4,-,-,- v=mono gl=.35 fa=5000,0,0,.8,0 e1=.09,.5,1,.35 l1=sine,6,.4,.2 m=l1>pitch:.12 rev=hall,.65,.3,.35
+Fifth Avenue | lead,power | o=saw8,saw8:s7:l.7,saw16:l.5,- v=mono gl=.05 fa=2500,.3,.3,.6,.35 e1=.003,.6,.85,.2 e2=.005,.5,.4,.2 drv=tube,.25,.6,.5
+Nasal Passage | lead,pulse | o=pu8:w.08,pu8:w.12:t7,-,- v=mono fa=3300,.25,.2,.7,.25 e1=.003,.5,.8,.15 l1=sine,5.8,.5,.3 m=l1>pitch:.09
+Cinder Whistle | lead,noise | o=tri4,sq4:l.2,-,- nz=.3 v=mono fa=1400,.6,.1,1,.1 e1=.03,.4,.8,.2 l1=sine,5.5,.6,.4 m=l1>pitch:.08 rev=plate,.55,.35,.25
+Slow Burn | lead,swell | o=saw8:t-6,saw8:t6,pu8:m.5,- ps=l2 v=mono gl=.12 tr=s fa=700,.35,.42,.6,.3 e1=.15,1,.95,.5 e2=.8,1.5,.6,.6 l1=sine,5,1.2,.6 m=l1>pitch:.09 dly=tape,1/4.,.4,.4,.25
+Copperplate | lead,fm | o=tri8,tri8,-,- v=mono mx=1>2:fm:.5 fa=4500,.1,.15,.7,.1 e1=.004,.7,.7,.25 e2=.004,.9,.2,.3 m=e2>fm:.3 rev=plate,.45,.4,.2
+Neon Tubing | lead,chorus | o=pu8:m.6,pu8:m.6:t8,saw4:l.3,- ps=l2 l2=tri,.8 v=mono gl=.04 fa=3800,.15,.2,.7,.15 e1=.004,.6,.85,.25 cho=dim,.5,.7,.55 dly=analog,1/8.,.35,.6,.2
+Hornet Survey | lead,buzz | o=saw8,saw8:s12:l.6,-,- v=mono sx=xm,s,.18,0 fa=3000,.35,.25,.7,.5 e1=.003,.5,.9,.12 l1=tri,7,.3,.2 m=l1>pitch:.09 drv=trans,.35,.6,.6
+Glass Cutter | lead,sync,lfo | o=saw8:l.2,saw4,-,- v=mono sx=sync,s,0,.4,lfo l1=tri,.25 fa=7000,.2,0,.6,.2 e1=.005,.6,.9,.3 dly=pp,1/8.,.45,.6,.25
+Old Money | lead,mellow | o=saw8,tri8,-,- v=mono gl=.06 fa=1300,.15,.2,.7,.15 e1=.02,.7,.85,.25 e2=.05,.6,.5,.3 l1=sine,5.1,.8,.5 m=l1>pitch:.07 cho=classic,.45,.4,.35 rev=plate,.45,.45,.18
+Wolfram Filament | lead,drive | o=saw8,sq16:l.5,-,- v=mono gl=.05 fa=2400,.45,.3,.7,.8,.5 e1=.003,.6,.9,.2 e2=.01,.5,.5,.2 drv=tube,.6,.5,.8 dly=analog,1/4,.35,.5,.2
+Third Rail | lead,harmony | o=saw8,saw8:s-5:l.7,-,- v=mono gl=.04 fa=3000,.25,.25,.7,.25 e1=.003,.6,.85,.2 l1=sine,5.7,.6,.4 m=l1>pitch:.08 dly=analog,1/8.,.4,.5,.22
+Paper Kite | lead,soft | o=tri8,pu4:w.4:l.25,-,- v=mono gl=.08 fa=2700,.1,.1,.8,.05 e1=.03,.5,.85,.3 l1=sine,4.7,.9,.5 m=l1>pitch:.07 m=l1>amp:.1 rev=hall,.6,.4,.3
+Two Hands Free | lead,duo | o=saw8,saw8:t7,sq8:l.7,tri16 v=duo gl=.04 @stereo_dist=.5 fa=2300,.3,.3,.7,.2 e1=.004,.6,.8,.2 e2=.006,.5,.35,.25 dly=analog,1/8.,.35,.5,.2
+Octave Escapement | lead,trill | o=pu8:w.35,saw8:l.5,-,- v=mono l1=sq,8,0,0,1/16 m=l1>pitch:.707 @mod2_polarity=1 fa=2800,.35,.2,.7,.2 e1=.003,.5,.8,.15 dly=pp,1/8.,.4,.6,.25
+Siren Watch | lead,bend | o=saw8,saw8:t9,-,- v=mono fa=3400,.3,.1,.7,.25 e1=.004,.5,.9,.4 e3=.35,.6,.4,.5,7 rev=hall,.5,.4,.2
+Tenor Bakelite | lead,reed | o=pu8:w.22,saw8:l.35,-,- v=mono gl=.05 fa=1500,.3,.3,.7,.4 e1=.02,.5,.85,.12 e2=.04,.4,.5,.15 l1=sine,5.3,.6,.4 m=l1>cutA:.06 m=l1>pitch:.05 rev=room,.5,.4,.18
+Cat Walk | lead,wah | o=saw8,-,-,- v=mono gl=.05 fa=600,.6,.45,.6,.35 e1=.003,.7,.8,.15 e2=.14,.35,.25,.2 drv=tube,.25,.6,.5
+Aerial Survey | lead,wide | o=saw8:p-.7,saw8:t8:p.7,saw4:l.3,- v=mono gl=.06 fa=4000,.15,.15,.7,.15 e1=.006,.7,.85,.35 dly=pp,1/8.,.45,.6,.28 rev=hall,.5,.4,.2
+Heterodyne | lead,ring | o=saw8:l.4,sq8:s7,-,- v=mono mx=1>2:ring:.7 fa=3500,.25,.25,.7,.25 e1=.003,.6,.8,.2 l1=sine,5.5,.5,.4 m=l1>pitch:.08 dly=analog,1/8.,.35,.5,.2
+Toy Box Solo | lead,8bit | o=sq4:l.8,-,-,- v=mono fa=12000,0,0,.5,0 e1=.001,.3,.6,.05 l1=tri,6.5,.2,.15 m=l1>pitch:.09 ag=c
+Drawbar Sinner | lead,organ | o=tri8,tri4:l.7,tri4:s7:l.5,tri2:l.4 v=mono fa=6000,0,.05,.7,.4 e1=.003,.15,.9,.06 cho=ens,.7,.5,.55 drv=tube,.4,.55,.6
+Backwards Man | lead,reverse | o=saw8,saw8:t7,-,- v=mono fa=500,.35,.5,.5,.2 e1=.45,.05,.6,.05 e2=.6,.05,.4,.05 rev=plate,.6,.3,.25
+Late Post | lead,delay | o=pu8:w.3,-,-,- v=mono gl=.05 fa=1800,.35,.3,.7,.2 e1=.003,.35,.4,.2 e2=.003,.25,.15,.2 dly=analog,1/4.,.65,.45,.38
+Vapour Lock | lead,fluid | o=mo8:x.4,mo8:x.6:t6,-,- v=mono gl=.1 fa=1600,.45,.3,.7,.2 e1=.02,.8,.85,.3 e2=.03,.6,.4,.3 l3=smooth,3 m=l3>cutA:.12 cho=dim,.4,.6,.45
+Brass Monkey Solo | lead,brass | o=saw8,saw8:t-7,saw16:l.35,- v=mono gl=.03 fa=700,.2,.42,.7,.35 e1=.02,.5,.85,.15 e2=.05,.35,.5,.18 e3=.001,.06,0,.05,-1.2 l1=sine,5.4,.6,.4 m=l1>pitch:.07
+Signal Corps | lead,morse | o=sq4:l.7,tri4,-,- v=mono ar=play,1,1/16,.5 ax=XX.X.XX.X.X.XXX. fa=2500,.3,.1,.7,.1 e1=.002,.2,.9,.03 dly=analog,1/8.,.4,.4,.25
+Blue Shift | lead,aftertouch | o=saw8,pu8:w.4:t5,-,- v=mono gl=.07 fa=1500,.35,.25,.7,.25 e1=.006,.7,.85,.25 m=at>cutA:.35 m=l1>pitch:.12:at l1=sine,5.6 dly=tape,1/8.,.4,.5,.22
+Pin Sharp | lead,pluck | o=saw8,sq4:l.5,-,- v=mono fa=1500,.4,.45,.8,.2 e1=.001,.35,.1,.2 e2=.001,.12,0,.1 dly=pp,1/8.,.5,.6,.3
+Worn Bearings | lead,unstable | o=saw8,saw8:t11,sq8:l.3,- v=mono gl=.08 fa=2200,.3,.25,.6,.35 e1=.006,.6,.85,.25 ag=a1 l3=rand,3 m=l3>fine:.18 dly=tape,1/8.,.45,.4,.25
+Lamp Oil | lead,dark | o=saw8,tri16:l.7,-,- v=mono gl=.09 fa=620,.4,.25,.7,.3 e1=.015,.8,.9,.3 e2=.08,.8,.5,.3 l1=sine,4.9,.8,.5 m=l1>pitch:.07 rev=hall,.55,.5,.22
+Comet Tail | lead,release | o=saw4:l.7,saw8,-,- v=mono fa=4500,.3,.2,.7,.15 e1=.003,.8,.5,2.2 e2=.003,1.4,.1,2 dly=pp,1/8.,.6,.6,.35 rev=hall,.7,.35,.3
+Emergency Exit | lead,s&x | o=saw8:l.4,saw8,saw16:l.4,saw8:t9 v=mono sx=sx,d,.4,.6,env fa=5000,.3,.2,.6,.45 e1=.002,.6,.85,.15 e2=.01,.7,.2,.2 drv=hard,.2,.6,.4
+[Classic Poly | EXTENDED ANALOG]
+Eight Of Everything | poly,saw | o=saw8,saw8:t7,-,- v=poly fa=1800,.2,.3,.6,.15 e1=.005,.9,.7,.4 e2=.008,.8,.35,.4 cho=classic,.55,.5,.45
+Slow Escalator | poly,strings | o=saw8,saw8:t-8,-,- v=poly fa=2600,.08,.1,.6,.05 e1=.28,1,.9,.9 cho=ens,.4,.5,.55 rev=hall,.5,.4,.2
+Amber Keys | poly,ep | o=tri8,tri4:l.4,sq8:l.12,- v=poly fa=1300,.1,.3,.9,.15 e1=.002,1.6,.15,.35 e2=.001,.5,.05,.3 cho=classic,.8,.35,.35 m=vel>cutA:.15
+Velvet Stab | poly,stab | o=saw8,pu8:w.35:t6,-,- v=poly fa=750,.3,.45,.6,.2 e1=.002,.45,.1,.25 e2=.002,.28,.05,.25 rev=plate,.45,.4,.2
+Glass Elevator | poly,bell | o=tri4,tri2:l.3:s7,tri8:l.6,- v=poly fa=6000,0,.05,.6,0 e1=.001,1.8,.05,1.2 cho=dim,.4,.6,.5 rev=plate,.55,.3,.25
+Pulse Of The Town | poly,pwm | o=pu8:m.65,pu8:m.65:t5,-,- ps=l2 l2=tri,.7 v=poly fa=1700,.15,.2,.6,.1 e1=.02,.8,.8,.5 e2=.03,.8,.5,.5 cho=classic,.4,.4,.35
+Woodblock Parade | poly,mallet | o=tri8,sq4:l.2,-,- v=poly fa=1500,.35,.35,1,.1 e1=.001,.22,0,.18 e2=.001,.06,0,.06 rev=room,.45,.35,.22
+Sunday Harmonium | poly,organ | o=pu8:w.18,pu4:w.3:l.4,-,- v=poly fa=2100,.1,0,.7,.1 e1=.05,.3,1,.12 l3=sine,5.8 m=l3>amp:.08 rev=room,.5,.4,.18
+Clockwork Clav | poly,funk | o=pu8:w.1,pu8:w.2:t4,-,- v=poly fa=1900,.4,.35,.8,.3 fb=hp12,220,.2,0,.4 rt=ser bl=1 e1=.001,.6,.1,.05 e2=.001,.15,.1,.05 m=vel>cutA:.2
+Twelve String Theory | poly,pluck | o=saw8,saw4:t6:l.6,-,- v=poly fa=2600,.15,.35,.7,.1 e1=.001,1.4,0,.5 e2=.001,.5,0,.4 cho=dim,.4,.5,.45 rev=plate,.45,.4,.18
+Broad Street | poly,stack | o=saw8,saw8:t5,-,- v=stack @stack_size=2 u=4,.35,.7 fa=1500,.2,.3,.6,.15 e1=.01,.8,.8,.5 e2=.02,.8,.4,.5 rev=hall,.4,.4,.15
+Hollow Reeds | poly,wood | o=sq8,tri4:l.3,-,- v=poly fa=1300,.15,.2,.8,.1 e1=.025,.6,.75,.2 e2=.03,.4,.4,.2 rev=room,.5,.4,.2
+Autumn Panel | poly,brass | o=saw8,saw8:t-6,-,- v=poly fa=600,.18,.4,.7,.2 e1=.03,.7,.75,.3 e2=.07,.6,.4,.35 cho=classic,.5,.4,.35
+Resonant Rain | poly,pluck | o=saw8:l.6,-,-,- v=poly fa=500,.7,.45,1,.05 e1=.001,.7,0,.6 e2=.001,.4,0,.4 dly=pp,1/8.,.45,.6,.28 rev=hall,.6,.4,.22
+Digital Winter | poly,fm | o=tri8:l.3,tri8,-,- v=poly mx=1>2:fm:.35 m=e2>fm:.3 fa=9000,0,0,.5,0 e1=.001,1.6,.1,.7 e2=.001,.6,0,.5 cho=dim,.35,.6,.5
+Soft Machinery | poly,soft | o=tri8,saw8:l.35,-,- v=poly fa=1000,.12,.25,.7,.1 e1=.015,1,.6,.5 e2=.02,.7,.3,.5 cho=classic,.45,.5,.4 rev=plate,.45,.45,.18
+House Of Chords | poly,chord | o=saw8,sq8:l.5,-,- v=xchord ch=3,7,10 @chord_size=4 fa=900,.3,.45,.5,.2 e1=.002,.35,.1,.2 e2=.002,.2,.05,.2 dly=analog,1/8.,.4,.45,.25 rev=plate,.4,.4,.15
+Minor Ninth Lift | poly,chord | o=saw8,pu8:w.3:t6,-,- v=xchord ch=7,10,14 @chord_size=4 fa=1200,.2,.35,.5,.1 e1=.008,.9,.5,.6 e2=.01,.6,.25,.6 cho=dim,.4,.6,.5 rev=hall,.5,.4,.22
+Notch Above | poly,phase | o=saw8,saw8:t9,-,- v=poly fa=5000,.05,.1,.5,.1 fb=notch,900,.3,0,.4 rt=ser bl=1 g=sine,.25 m=g>cutB:.3 e1=.02,.9,.8,.6 cho=classic,.35,.4,.3
+Ivory Tax | poly,piano | o=pu8:w.22,saw8:l.5,tri8:l.4,- v=poly fa=1700,.05,.35,.8,.15 e1=.001,1.8,0,.22 e2=.001,.7,0,.2 m=vel>cutA:.22 rev=room,.4,.4,.15
+Fresh Solder | poly,bright | o=saw8,saw4:l.5,-,- v=poly fa=4500,.2,.2,.6,.2 e1=.002,.6,.5,.2 e2=.002,.4,.3,.2 dly=dig,1/8.,.3,.7,.18
+Parallel Lines | poly,dual filter | o=saw8,pu8:w.3,-,- v=poly rt=par bl=.5 fa=450,.4,.35,.6,.2 fb=hp12,2400,.3,-.1,.5 e1=.006,.9,.7,.4 e2=.01,.7,.3,.4 rev=plate,.45,.35,.18
+Garden Gate | poly,gated | o=saw8,saw8:t7,-,- v=poly l1=sq,4,0,0,1/16 @lfo1_unipolar=1 m=l1>amp:-.95 fa=2800,.2,.1,.6,.15 e1=.01,1,.95,.3 rev=plate,.5,.35,.22
+Tea Room | poly,vibes | o=tri8,tri2:l.12,-,- v=poly fa=4000,0,.1,.8,0 e1=.001,1.5,0,.9 l3=sine,5.2 m=l3>amp:.25 rev=room,.55,.35,.25
+Quiet Carriage | poly,dark | o=saw8,saw8:t5,sq16:l.3,- v=poly fa=420,.2,.25,.7,.1 e1=.03,1,.8,.7 e2=.06,1,.4,.7 cho=ens,.3,.4,.4
+Spread Betting | poly,wide | o=saw8:p-.8,saw8:p.8:t8,-,- v=poly fa=2200,.15,.25,.6,.1 e1=.008,.8,.7,.45 e2=.01,.7,.4,.45 @stereo_dist=.4 rev=plate,.4,.4,.15
+Kalimba Court | poly,pluck | o=tri4,tri4:s12:l.25,-,- nz=.02 v=poly fa=3500,.2,.2,1,.05 e1=.001,.5,0,.4 e2=.001,.08,0,.08 dly=analog,1/8,.35,.5,.2 rev=room,.5,.3,.2
+Sample And Fold | poly,s&h | o=pu8:w.3,saw8:l.5,-,- v=poly l1=sh,6,0,0,1/16 m=l1>cutA:.3 fa=1100,.55,.05,.6,.1 e1=.005,.8,.8,.4 dly=pp,1/8.,.45,.6,.25
+Low Ceiling | poly,house | o=sq8,saw8:l.6,sq16:l.4,- v=poly fa=700,.25,.4,.5,.2 e1=.002,.4,.35,.12 e2=.002,.2,.1,.12 rev=room,.35,.5,.15
+Swell Pedal | poly,volume | o=saw8,saw8:t-7,-,- v=poly fa=1600,.12,.25,.6,.1 e1=.5,1,1,.8 e2=.7,1,.7,.9 cho=dim,.35,.5,.45 dly=analog,1/4,.35,.5,.2
+Cathode Choir | poly,vocal | o=saw8,pu8:w.35:t6,-,- v=poly rt=par bl=.55 fa=700,.5,.05,.2,.05 fb=bp12,1150,.75,0,.15 e1=.08,.8,.9,.6 l1=sine,4.9,.8,.4 m=l1>fine:.1 cho=ens,.45,.5,.5 rev=hall,.5,.4,.22
+Pocket Symphony | poly,layer | o=saw8,saw4:l.4,tri16:l.6,pu8:m.5:l.4 ps=l2 v=poly fa=1500,.12,.25,.6,.1 e1=.03,1,.75,.6 e2=.05,1,.4,.6 cho=classic,.4,.45,.35 rev=hall,.5,.4,.2
+Struck Copper | poly,ring | o=tri8:l.3,tri4:s7,tri8:l.5,- v=poly mx=1>2:ring:.8 fa=5000,0,.15,.6,.05 e1=.001,1.2,0,.9 rev=plate,.55,.35,.25
+Rolling Blackout | poly,tremolo | o=saw8,saw8:t6,-,- v=poly g=tri,3.2 m=g>pan:.7 m=g>cutA:.12 fa=1500,.25,.2,.6,.15 e1=.01,1,.8,.5 rev=plate,.4,.4,.15
+Everyday Polysynth | poly,all-round | o=saw8,pu8:w.4:m.35,-,- ps=l2 l2=tri,.55 v=poly fa=1400,.22,.32,.65,.15 e1=.006,1,.65,.35 e2=.01,.8,.35,.35 cho=dim,.4,.5,.4
+[Sync & Cross Mod | EXTENDED ANALOG]
+Tooth And Comb | sync,poly | o=saw8:l.2,saw8,-,- v=poly sx=sync,s,0,.7,env fa=6000,.15,.15,.5,.2 e1=.003,.9,.6,.3 e2=.004,.8,.1,.3 cho=dim,.4,.5,.4
+Buzzard Loop | sync,sequence | o=saw16:l.3,saw16,-,- v=mono sx=sync,s,0,.5,env sq=1/16:0,0,12,0,x,0!,10,12,0,0,x,7,5!,0,3,x fa=2600,.35,.2,.5,.4 e1=.001,.2,.3,.06 e2=.002,.18,.05,.06 dly=pp,1/8.,.35,.6,.18
+Hinge | sync,velocity | o=saw8:l.25,pu8:w.3,-,- v=poly sx=sync,s,0,0 m=vel>slave:.65 fa=4500,.2,.2,.6,.2 e1=.002,.7,.4,.25 e2=.002,.4,.2,.25 rev=plate,.4,.4,.18
+Rotary Shaver | sync,lfo | o=saw8:l.2,saw8,saw8:l.2:t6,saw4 v=mono sx=sync,d,0,.5,lfo l1=tri,.9 fa=5000,.25,0,.6,.3 e1=.01,.6,1,.3 cho=classic,.4,.4,.35
+Partial Eclipse | soft sync | o=saw8,saw8:s7,tri8:l.3,- v=poly mx=1>2:sync:.45 m=e2>o2p:.6 fa=3000,.2,.25,.6,.15 e1=.006,1,.6,.4 e2=.02,1.2,.2,.5 rev=plate,.5,.4,.2
+Iron Orchard | xmod,poly | o=tri8:l.2,tri8,-,- v=poly sx=xm,s,.5,0 fa=4000,.1,.3,.6,.1 e1=.002,1.4,.1,.8 e2=.002,.9,0,.7 rev=hall,.55,.35,.25
+Clang Association | xmod,perc | o=tri4:l.2,sq4:s6,-,- v=poly sx=xm,s,.85,.2,env fa=6500,.1,.1,.5,.2 e1=.001,.35,0,.3 e2=.001,.15,0,.1 rev=room,.45,.3,.25 dly=pp,1/8.,.35,.6,.15
+Gamelan Relay | xmod,bell,arp | o=tri4:l.3,tri2:s5,tri4:s1,- v=poly sx=xm,s,.4,0 ar=play,2,1/16,.4 fa=6000,0,.1,.5,0 e1=.001,.7,0,.6 rev=plate,.5,.3,.22
+Prismatic | s&x,pad | o=saw8:l.3,saw4,saw8:t5,- v=poly sx=sx,s,.3,.3,lfo l1=tri,.12 fa=3500,.15,.1,.5,.1 e1=.5,1.5,.9,1.5 cho=dim,.3,.6,.5 rev=hall,.65,.35,.3
+Bolt Cutter | s&x,bass | o=saw16:l.6,saw16,-,- v=mono sx=sx,s,.35,.45,env fa=1500,.4,.3,.4,.6,.3 e1=.002,.4,.6,.1 e2=.002,.25,.1,.1 drv=trans,.3,.5,.5
+Vocal Fold | sync,formant | o=saw8:l.2,tri4,-,- v=mono gl=.07 sx=sync,s,0,.3,lfo l1=smooth,1.6 fa=2800,.3,0,.6,.1 e1=.03,.6,.95,.25 rev=plate,.5,.4,.2
+Tidal Gears | xmod,evolving | o=saw16:l.4,tri8,saw16:s7:l.4,tri8:s7 v=mono sx=xm,d,.25,0 g=tri,.07 m=g>xmod:.4 fa=1800,.35,.1,.4,.2 e1=.8,2,1,2 rev=hall,.7,.4,.3
+Wire Fox | fm,lead | o=tri8:l.3,saw8,-,- v=mono gl=.05 mx=1>2:fm:.6 mx=2>1:fm:.3 fa=3500,.25,.2,.7,.3 e1=.003,.6,.85,.2 l1=sine,5.5,.5,.3 m=l1>pitch:.08 dly=analog,1/8.,.35,.5,.2
+Ring Binder | ring,chord | o=saw8:l.3,saw8:s12,pu8:w.3:l.4,- v=poly mx=1>2:ring:.9 fa=2000,.25,.35,.6,.15 e1=.003,.7,.3,.3 e2=.003,.4,.1,.3 cho=classic,.5,.4,.35
+Cascade Failure | matrix,chain | o=tri8:l.2,tri8:l.2:s5,saw8:l.3,saw8 v=mono mx=1>2:fm:.45 mx=2>3:xmod:.3 mx=3>4:sync:1 m=e2>o4p:.6 fa=4200,.25,.15,.5,.25 e1=.004,1,.7,.3 e2=.01,1.3,.1,.4
+Bent Antenna | sync,bend | o=saw8:l.2,saw8,pu8:l.2,pu8:w.3:t7 v=mono sx=sync,d,0,.3,env @bend_range=0 m=bend>slave:.8 m=wheel>slave:.6 fa=5000,.2,.1,.6,.3 e1=.003,.6,.9,.2 e2=.004,.8,.3,.3 dly=analog,1/8.,.35,.5,.2
+Quarry Bell | xmod,low | o=tri16:l.4,tri8:s1,-,- v=mono sx=xm,s,.65,.15,env fa=2200,.2,.25,.3,.2 e1=.001,4,0,3 e2=.001,2,0,2 rev=hall,.8,.4,.35
+Sawmill Choir | sync,unison | o=saw8:l.2,saw8,-,- v=uni u=6,.35,.7 sx=sync,s,0,.55,env fa=5500,.12,.1,.6,.2 e1=.01,.9,.85,.4 e2=.25,1.6,.3,.6 rev=hall,.4,.4,.15
+Geiger Garden | xmod,random | o=sq4:l.2,tri2,-,- v=mono sx=xm,s,.7,0 l1=sh,9 m=l1>slave:.5 fa=5000,.3,0,.5,.1 e1=.002,.4,.8,.2 dly=pp,1/16.,.5,.6,.3
+Vernier Slip | sync,detune | o=saw8,saw8:t14,saw8:t-13,- v=mono mx=1>2:sync:.25 mx=1>3:sync:.25 fa=2700,.25,.25,.6,.25 e1=.004,.7,.8,.25 e2=.006,.6,.35,.25
+Clipped Wings | sync,pluck | o=saw8:l.2,saw4,-,- v=poly sx=sync,s,0,.6,env fa=7000,.1,0,.5,.15 e1=.001,.4,0,.3 e2=.001,.12,0,.1 dly=pp,1/8.,.45,.6,.28 rev=plate,.4,.3,.15
+Alloy Pad | xmod,pad | o=tri8:l.25,tri8:s7,tri8:t5,- v=poly sx=xm,s,.18,0 l2=sine,.2 m=l2>xmod:.12 fa=2400,.1,.1,.6,.05 e1=.7,2,.85,1.8 cho=ens,.3,.45,.45 rev=hall,.65,.4,.3
+Barbed Arp | sync,arp | o=saw8:l.2,saw8,-,- v=mono sx=sync,s,0,.6,env ar=ud,3,1/16,.45 ax=XxxXxxXx fa=5000,.25,.1,.6,.3 e1=.001,.2,.4,.08 e2=.002,.2,0,.08 dly=dig,1/8.,.35,.7,.2
+Mainframe Hum | xmod,drone | o=sq16:l.3,sq16:s-1,sq16:l.3,tri16:s6 v=mono sx=xm,d,.4,0 fa=900,.3,0,.3,.3 e1=1,1,1,2 g=smooth,.3 m=g>xmod:.25 m=g>cutA:.15 rev=hall,.7,.5,.25
+Glass Harp Error | xmod,soft | o=tri2:l.15,tri4,-,- v=poly sx=xm,s,.2,0 fa=5000,0,0,.6,0 e1=.25,.8,.8,1.2 l1=sine,4.6,.7,.4 m=l1>amp:.15 rev=plate,.65,.3,.35
+Four Way Stop | matrix,ring | o=sq8,sq8:s3,sq8:s7,sq8:s10 v=mono mx=1>2:ring:1 mx=2>3:ring:1 mx=3>4:ring:1 fa=1700,.35,.35,.4,.2 e1=.002,.5,.4,.2 e2=.002,.3,.1,.2 dly=analog,1/8.,.45,.45,.25
+Sync Or Swim | sync,wave | o=saw8:l.15,saw8,-,- v=poly sx=sync,s,0,.45,lfo l1=tri,1,0,0,1/2 fa=4500,.2,0,.5,.15 e1=.02,.9,.9,.5 cho=dim,.4,.5,.4
+Rust Belt | xmod,lead | o=saw16:l.3,saw8,sq8:l.3,- v=mono gl=.05 sx=xm,s,.28,.1,env fa=2000,.45,.3,.6,.6,.4 e1=.003,.7,.85,.2 e2=.01,.6,.3,.2 ag=a.7 drv=tube,.35,.5,.6
+Plate Tectonics | s&x,hit | o=saw16:l.6,saw8,saw16:t9:l.6,sq8 v=mono sx=sx,s,.55,.7,env fa=5000,.3,.2,.4,.5 e1=.001,1.8,0,1.5 e2=.001,.9,0,.8 rev=hall,.75,.35,.3
+Aluminium Duck | sync,quack | o=saw8:l.2,pu8:w.2,-,- v=mono sx=sync,s,0,.5,env fa=1000,.55,.35,.6,.35 e1=.002,.3,.5,.08 e2=.06,.1,.1,.08
+Split Atom | sync,duo | o=saw8:l.3,saw8,saw16:l.3,saw16 v=duo sx=sync,d,0,.55,env @stereo_dist=.6 fa=3500,.25,.2,.6,.3 e1=.003,.7,.8,.2 e2=.004,.9,.1,.3 dly=analog,1/8.,.3,.5,.18
+Bronze Age | fm,bell | o=tri8:l.15,tri8,tri2:l.12,- v=poly mx=1>2:fm:.55 mx=3>2:fm:.35 fa=8000,0,0,.5,0 e1=.001,2.2,0,1.6 e4=.001,.7,0,.6 m=e4>fm:.35 rev=plate,.6,.3,.25
+Pulse Code | sync,pwm | o=pu8:l.2,pu8:m.7,-,- ps=env v=poly sx=sync,s,0,.4,env fa=3600,.2,.2,.6,.2 e1=.003,.8,.5,.3 e2=.004,.7,.15,.3 cho=classic,.5,.4,.3
+Wasp Nest Unison | xmod,unison | o=saw8:l.3,saw8,-,- v=uni u=5,.5,.8 sx=xm,s,.2,0 fa=2800,.25,.25,.6,.3 e1=.005,.8,.85,.3 l1=tri,6.2,.4,.2 m=l1>xmod:.15
+Last Harmonic | sync,slow | o=saw8:l.1,saw8,-,- v=poly sx=sync,s,0,.8,env fa=4000,.1,0,.6,.1 e1=.6,1,1,2.5 e2=3.5,3,.2,3 rev=hall,.7,.35,.3
+[Brass & Strings | EXTENDED ANALOG]
+Civic Brass | brass,poly | o=saw8,saw8:t7,-,- v=poly fa=560,.15,.42,.7,.2 e1=.03,.7,.8,.25 e2=.06,.55,.5,.3 rev=hall,.4,.4,.15
+Bold Type Brass | brass,stack | o=saw8,saw8:t-5,saw16:l.35,- v=stack @stack_size=2 u=4,.25,.6 fa=700,.12,.42,.6,.3 e1=.02,.6,.85,.2 e2=.045,.5,.55,.25
+Fall Off Section | brass,bend | o=saw8,saw8:t8,-,- v=poly fa=650,.15,.42,.6,.25 e1=.02,.5,.8,.3 e2=.04,.5,.5,.3 e3=.001,.09,0,.3,-1.5 rev=room,.5,.4,.18
+French Horn Desk | brass,soft | o=tri8,saw8:l.55,-,- v=poly fa=420,.1,.3,.7,.1 e1=.06,.8,.85,.3 e2=.11,.6,.5,.35 rev=hall,.6,.45,.28
+Synth Punch 81 | brass,stab | o=saw8,saw8:t6,sq8:l.3,- v=poly fa=800,.2,.45,.6,.3 e1=.002,.3,.3,.1 e2=.002,.2,.15,.1 rev=plate,.35,.35,.18
+Crescendo Order | brass,swell | o=saw8:t-6,saw8:t6,saw4:l.25,- v=poly fa=380,.2,.5,.5,.2 e1=.08,1,.95,.3 e2=1.4,1,.8,.4 rev=hall,.5,.4,.2
+Muted Trumpets | brass,mute | o=pu8:w.16,saw8:l.3,-,- v=poly fa=2600,.2,.2,.6,.2 fb=hp12,700,.3,0,.5 rt=ser bl=1 e1=.015,.5,.8,.12 e2=.03,.3,.4,.15 rev=room,.45,.4,.2
+Chorale | brass,chord | o=saw8,saw8:t5,-,- v=xchord ch=4,7,12 @chord_size=4 fa=600,.12,.38,.5,.15 e1=.05,.8,.85,.4 e2=.09,.7,.5,.4 rev=hall,.6,.4,.25
+Tuba Mirum | brass,low | o=saw16,tri16,-,- v=mono fa=300,.15,.38,.6,.3 e1=.03,.6,.85,.15 e2=.05,.4,.5,.2 rev=hall,.4,.45,.15
+Ensemble 32 | strings,ensemble | o=saw8,saw8:t9,saw8:t-8,saw4:l.35 v=poly fa=3200,.05,.05,.5,.05 e1=.3,1,.95,.8 cho=ens,.45,.55,.65 rev=hall,.45,.4,.18
+Solina Avenue | strings,machine | o=saw8,saw4:l.5,-,- v=poly fa=4500,0,0,.4,0 fb=hp12,260,.05,0,.2 rt=ser bl=1 e1=.12,.5,1,.5 cho=ens,.7,.7,.8
+Chamber Four | strings,solo | o=saw8:p-.4,pu8:w.4:m.25:p.4,-,- ps=l2 v=poly fa=1500,.12,.15,.6,.1 e1=.09,.8,.85,.3 e2=.12,.7,.6,.3 l1=sine,5.2,.7,.4 m=l1>fine:.14 rev=room,.6,.4,.25
+Low Strings Union | strings,cello | o=saw16,saw16:t7,saw8:l.4,- v=poly fa=900,.12,.2,.5,.15 e1=.13,1,.9,.5 e2=.2,1,.6,.5 cho=ens,.35,.35,.35 rev=hall,.5,.45,.2
+Tremolando | strings,tremolo | o=saw8,saw8:t-9,-,- v=poly l3=tri,11 m=l3>amp:.45 fa=2400,.08,.1,.5,.05 e1=.15,1,.95,.5 cho=ens,.4,.4,.45 rev=hall,.55,.4,.25
+Pizzicato Rule | strings,pluck | o=saw8,tri8:l.6,-,- nz=.03 v=poly fa=1200,.15,.35,.8,.05 e1=.001,.28,0,.22 e2=.001,.1,0,.1 rev=hall,.45,.4,.28
+Cinema Two | strings,wide | o=saw8:p-.6,saw8:p.6:t10,saw4:l.3,saw16:l.4 v=stack @stack_size=2 u=4,.3,.9 fa=2000,.08,.15,.5,.05 e1=.5,1.5,.95,1.4 e2=.9,2,.6,1.5 rev=hall,.7,.35,.3
+Bow Pressure | strings,expressive | o=saw8,saw8:t6,-,- v=poly fa=800,.15,.1,.6,.15 e1=.1,.8,.9,.35 m=at>cutA:.35 m=wheel>cutA:.3 l1=sine,5.4 m=l1>fine:.2:at cho=ens,.4,.35,.35 rev=hall,.5,.4,.2
+Reverse Bow | strings,reverse | o=saw8,saw8:t-7,-,- v=poly fa=700,.15,.45,.5,.1 e1=.8,.08,.5,.12 e2=1,.1,.3,.1 rev=plate,.6,.35,.28
+Accordion Band | reeds,musette | o=pu8:w.25,pu8:w.25:t18,saw4:l.25:t-15,- v=poly fa=3200,.08,0,.5,.1 e1=.03,.3,1,.08 l1=sine,5.8 m=l1>amp:.06
+Silver Bows | strings,bright | o=saw4,saw8:t5,saw4:t-8:l.6,- v=poly fa=5500,.05,.05,.4,0 fb=hp12,400,.1,0,.3 rt=ser bl=1 e1=.22,.8,.95,.7 cho=ens,.5,.5,.5 rev=plate,.6,.3,.25
+Octet In Oil | strings,dark | o=saw8,saw16:l.6,-,- v=poly fa=620,.15,.15,.6,.15 e1=.35,1.2,.9,1 e2=.6,1.4,.6,1 cho=classic,.3,.4,.35 rev=hall,.65,.5,.28
+Half Section | brass&strings,layer | o=saw8,saw8:t6,saw8:t-9,saw4:l.4 v=poly rt=spl bl=.5 fa=520,.15,.42,.6,.2 fb=lp12,3000,.05,0,.4 e1=.05,.8,.85,.5 e2=.06,.6,.4,.4 cho=ens,.4,.35,.35 rev=hall,.5,.4,.2
+Bugle Call Arp | brass,arp | o=saw8,saw8:t7,-,- v=mono ar=play,2,1/8T,.7 fa=700,.18,.4,.7,.25 e1=.015,.3,.8,.1 e2=.03,.25,.4,.12 rev=hall,.6,.35,.28
+Bass Trombones | brass,unison | o=saw16,saw16:t8,-,- v=uni u=4,.25,.5 fa=420,.2,.45,.6,.4,.2 e1=.02,.5,.85,.15 e2=.04,.4,.5,.2
+Glass Bow | strings,harmonic | o=tri4,saw4:l.3,tri2:l.25,- nz=.03 v=poly fa=4200,.25,0,.8,0 e1=.4,1,.9,1 l1=sine,5,.9,.5 m=l1>fine:.1 rev=hall,.7,.3,.35
+[Pads | EXTENDED ANALOG]
+Slow Weather | pad,warm | o=saw8,saw8:t8,tri16:l.5,- v=poly fa=700,.2,.2,.5,.1 e1=1.2,2,.9,2.5 e2=2.2,3,.6,3 cho=ens,.25,.5,.5 rev=hall,.7,.4,.32
+Petrol Blue | pad,pwm | o=pu8:m.7,pu8:m.7:t6,-,- ps=l2 l2=tri,.3 v=poly fa=1100,.15,.15,.5,.05 e1=.8,2,.9,2 cho=dim,.3,.6,.5 rev=hall,.65,.4,.3
+Two Filters Breathing | pad,dual filter | o=saw8,saw8:t-7,pu8:m.4,pu8:m.4:t8 ps=l2 v=poly rt=spl bl=.5 l3=tri,.13 m=l3>cutA:.22 m=l3>cutB:-.25 fa=700,.4,.05,.4,.1 fb=bp12,1400,.5,.05,.4 e1=1,2,.95,2.4 rev=hall,.7,.35,.3
+Frosted Panel | pad,noise | o=tri8,tri4:l.5:t4,-,- nz=.1 v=poly fa=3000,.35,0,.7,0 fb=hp12,500,.2,0,.4 rt=ser bl=1 e1=1,2,.9,2.5 g=smooth,.4 m=g>cutA:.15 rev=shim,.6,.35,.35
+Motion Of Tides | pad,motion | o=saw8,saw8:t7,-,- v=poly mo=8,smooth,1 mp=cut:.5:-.6,-.1,.5,.9,.4,0,-.4,-.8 mp=st:.6:-1,-.5,0,.5,1,.5,0,-.5 fa=900,.3,0,.5,.1 e1=.9,2,1,2.2 rev=hall,.65,.4,.28
+Low Orbit | pad,sub | o=saw16,tri16,saw8:l.5:t7,- v=poly fa=420,.25,.15,.4,.15 e1=1.4,2,1,3 e2=2.5,3,.7,3 l2=sine,.09 m=l2>cutA:.15 rev=hall,.8,.45,.33
+Choir Of Relays | pad,vocal | o=saw8,saw8:t9,-,- v=poly rt=par bl=.5 fa=600,.55,0,.15,0 fb=bp12,1050,.8,0,.1 l2=smooth,.35 m=l2>cutAB:.06 e1=.6,1.5,.95,1.6 cho=ens,.4,.5,.6 rev=hall,.7,.35,.32
+Overnight Train | pad,pulse | o=saw8,pu8:w.35:t6,-,- v=poly l1=down,2,0,0,1/8 @lfo1_unipolar=1 m=l1>amp:-.6 fa=1100,.25,.1,.5,.1 e1=.5,1.5,1,1.8 dly=pp,1/8.,.45,.5,.28 rev=hall,.6,.4,.22
+Polar Route | pad,shimmer | o=tri8,saw8:l.3,-,- v=poly fa=1600,.1,.1,.6,0 e1=1.1,2,.9,2.5 rev=shim,.75,.3,.45
+Thaw | pad,evolving | o=mo8:x.1,mo8:x.3:t7,-,- v=poly fa=1300,.2,0,.5,.05 e4=5,4,.5,3 m=e4>cutA:.35 l2=tri,.15 m=l2>pw:.4 e1=1.3,2,1,3 cho=dim,.25,.5,.45 rev=hall,.75,.35,.32
+Copper Sunset | pad,brass | o=saw8,saw8:t-6,-,- v=poly fa=420,.18,.42,.5,.15 e1=.4,1.5,.9,1.6 e2=1.2,2.5,.4,2 cho=classic,.3,.5,.4 rev=hall,.6,.4,.25
+Suspended Bridge | pad,chord | o=saw8,saw8:t6,-,- v=xchord ch=5,7,14 @chord_size=4 fa=900,.2,.2,.4,.1 e1=.7,2,.9,2 e2=1.4,2,.6,2 cho=dim,.3,.6,.5 rev=hall,.7,.35,.3
+Blurred Neon | pad,wide | o=saw8:p-.9,saw8:p.9:t11,pu4:w.3:l.25,- v=poly fa=1700,.15,.1,.5,.1 e1=.5,1.5,.95,1.8 @stereo_dist=.5 cho=dim,.45,.8,.6 dly=pp,1/4,.4,.5,.2 rev=hall,.6,.35,.22
+Radio Silence | pad,lofi | o=tri8,saw8:l.35,-,- nz=.05 v=poly fa=1000,.15,.1,.5,.3,.4 fb=hp12,320,.1,0,.2 rt=ser bl=1 e1=.6,1.5,.9,1.6 ag=a1 l3=rand,1.4 m=l3>fine:.12 dly=tape,1/4,.5,.35,.3 rev=plate,.6,.5,.25
+Orbital Decay | pad,falling | o=saw8,saw8:t8,-,- v=poly fa=5000,.3,0,.4,.1 e4=.01,8,0,4 m=e4>cutA:.4 @flta_cutoff=500 e1=.3,2,1,3 l2=sine,.2 m=l2>pan:.4 rev=hall,.75,.4,.3
+Quiet Engine | pad,drone | o=saw16,saw16:s7:l.6,saw8:t5:l.5,- v=poly fa=380,.35,0,.3,.2 l2=tri,.06 m=l2>cutA:.25 l3=smooth,.5 m=l3>resA:.15 e1=1.5,2,1,3 rev=hall,.8,.45,.3
+Lace | pad,delicate | o=tri4,tri4:t6,tri2:l.2,- v=poly fa=4500,0,0,.6,0 e1=.7,2,.7,2.5 l3=sine,3.6,2,1 m=l3>amp:.14 dly=pp,1/8.,.5,.6,.3 rev=shim,.6,.3,.3
+Notched Horizon | pad,phaser | o=saw8,saw8:t9,saw16:l.4,- v=poly fa=6000,0,0,.4,0 fb=notch,1000,.2,0,.3 rt=ser bl=1 g=tri,.1 m=g>cutB:.45 e1=.8,2,.95,2 cho=dim,.2,.5,.4 rev=hall,.6,.4,.25
+Glacier Mono | pad,unison | o=saw8,saw16:l.6,-,- v=uni u=8,.3,1 gl=.4 fa=800,.25,.2,.5,.15 e1=.9,2,1,2.5 e2=1.8,2,.6,2.5 rev=hall,.75,.4,.3
+Ring Of Salt | pad,ring | o=tri8:l.3,saw8:s12:l.6,tri8,- v=poly mx=1>2:ring:.7 l2=sine,.17 m=l2>ring:.35 fa=2600,.1,.05,.5,.05 e1=.9,2,.9,2.2 rev=hall,.75,.35,.34
+Paper Lanterns | pad,plucked | o=saw8:l.6,tri4:l.6,-,- v=poly fa=800,.3,.4,.6,.05 e1=.004,2.5,.5,2 e2=.003,.6,.15,1.5 cho=ens,.3,.4,.4 rev=hall,.7,.35,.3
+Slow Dissolve | pad,blend | o=saw8,pu8:w.3:t6,-,- v=poly rt=par bl=.1 fa=600,.3,.05,.4,.1 fb=hp12,1800,.4,0,.4 l2=tri,.11 m=l2>blend:.45 e1=.8,2,.95,2.4 cho=dim,.3,.5,.4 rev=hall,.7,.35,.28
+Cassette Clouds | pad,wobble | o=saw8,tri8,-,- v=poly fa=1200,.15,.1,.5,.25,.3 l1=smooth,1.3 m=l1>pitch:.09 ag=a.8 e1=.5,1.5,.9,1.6 cho=classic,.6,.6,.5 dly=tape,1/4.,.45,.4,.22 rev=plate,.6,.5,.2
+Harbour Lights | pad,bell | o=saw8:l.5,tri4,tri2:s7:l.25,- v=poly rt=spl bl=.5 fa=700,.2,.1,.5,.05 fb=lp12,6000,0,0,.4 e1=.02,3,.5,2.5 cho=dim,.35,.5,.45 rev=hall,.7,.3,.32
+Eighth Floor Heat | pad,resonant | o=saw8,saw8:t7,-,- v=poly fa=650,.62,.15,.5,.05 l2=tri,.08 m=l2>cutA:.28 e1=1,2,1,2.5 e2=2,2,.5,2 dly=pp,1/4.,.45,.5,.2 rev=hall,.7,.4,.25
+[Arpeggios | ORIGINAL DNA]
+Relay Runner | arp,classic | o=saw8,saw8:t6,-,- v=mono ar=up,2,1/16,.5 fa=1200,.4,.38,.6,.2 e1=.002,.25,.4,.1 e2=.002,.18,.05,.1 dly=analog,1/8.,.4,.5,.24
+Rotating Quartet | arp,vco rotate | o=saw16,pu8:w.2,tri4,sq2:l.4 v=cpoly ar=up,2,1/16,.5 fa=2400,.3,.25,.7,.15 e1=.002,.3,.3,.12 e2=.002,.2,.1,.1 dly=pp,1/8.,.4,.6,.22
+Mask Sequence | arp,osc sequence | o=saw16,sq8:l.8,saw4:l.6,tri2:l.8 v=mono ar=up,1,1/16,.45 ao=1387512f139b1387 fa=1800,.35,.3,.6,.2 e1=.001,.22,.25,.08 e2=.001,.16,.05,.08 dly=analog,1/8.,.4,.5,.2
+Neon Staircase | arp,bright | o=saw8,saw4:l.6,-,- v=poly ar=ud,3,1/16,.6 fa=3500,.25,.2,.6,.15 e1=.002,.35,.3,.3 cho=dim,.5,.5,.4 dly=pp,1/8.,.45,.6,.28 rev=plate,.4,.3,.12
+Swing Shift | arp,swing | o=sq8,saw16:l.7,-,- v=mono ar=ud,1,1/16,.4,.45 ax=X.xxX.xx fa=900,.45,.4,.6,.3 e1=.001,.2,.2,.08 e2=.001,.13,0,.08 rev=room,.35,.4,.14
+Harp Without Strings | arp,harp | o=tri8,tri4:l.4,-,- v=poly ar=up,4,1/32,.9 fa=4500,.05,.1,.7,0 e1=.001,1,0,.9 dly=pp,1/8.,.4,.6,.25 rev=hall,.65,.3,.3
+Chordal Conveyor | arp,chord | o=saw8,pu8:w.3:t6,-,- v=poly ar=chord,2,1/8,.3 ax=X.xX.xX.xX.xX.xx fa=1000,.35,.4,.5,.2 e1=.002,.3,.2,.2 e2=.002,.2,.05,.2 dly=analog,1/8.,.45,.5,.25 rev=plate,.4,.4,.15
+Random Access | arp,random | o=pu8:w.3,-,-,- v=poly ar=rnd,3,1/16,.35 fa=1400,.55,.3,.8,.1 m=nrnd>cutA:.25 m=nrnd>pan:.7 e1=.001,.3,0,.25 e2=.001,.14,0,.12 dly=pp,1/8.,.5,.6,.3 rev=hall,.5,.35,.18
+Ratchet Set | arp,ratchet | o=saw8,sq16:l.6,-,- v=mono ar=up,2,1/16,.5 ara=1112111311121114 fa=1000,.5,.38,.6,.25 e1=.001,.12,.1,.05 e2=.001,.08,0,.05 dly=dig,1/8.,.35,.6,.18
+Slow Lantern Arp | arp,ambient | o=tri8,saw8:l.25,-,- v=poly ar=play,2,1/4,.8 fa=1300,.2,.2,.6,.05 e1=.05,1.5,.3,2 cho=ens,.3,.4,.4 dly=pp,1/4.,.6,.5,.38 rev=shim,.7,.35,.33
+Triplet Engine | arp,triplet | o=saw16,saw8:t5,-,- v=mono ar=down,3,1/8T,.5 fa=800,.45,.42,.5,.3 e1=.001,.25,.3,.08 e2=.001,.16,.05,.08 dly=analog,1/4,.4,.5,.22
+Five Against Four | arp,polymeter | o=pu8:w.25,tri4:l.7,-,- v=poly ar=up,2,1/16,.45 @arp_length=5 ax=Xx.xx sq=1/4:0,0,5,3 @seq_length=4 fa=1500,.4,.3,.7,.15 e1=.001,.28,.1,.15 e2=.001,.16,0,.1 dly=pp,1/8.,.45,.6,.25
+Transposed Relay | arp,seq transpose | o=saw8,sq8:l.5,-,- v=mono ar=ud,2,1/16,.5 sq=1/1:0,-4,3,-2 @seq_length=4 fa=1300,.4,.35,.6,.2 e1=.002,.24,.35,.1 e2=.002,.17,.05,.1 dly=analog,1/8.,.4,.5,.22
+Glockenwerk | arp,bell | o=tri2,tri4:l.5,-,- v=poly mx=2>1:fm:.25 ar=play,2,1/16,.4 ax=XxxxxxXxxxxxXxxx fa=9000,0,0,.4,0 e1=.001,.8,0,.7 rev=plate,.55,.25,.25
+Sweeping Up | arp,filter motion | o=saw8,saw8:t7,-,- v=mono ar=up,2,1/16,.55 g=tri,.06 m=g>cutA:.4 fa=900,.5,.2,.5,.25 e1=.002,.25,.5,.1 e2=.002,.18,.1,.1 dly=pp,1/8.,.45,.6,.25
+Dotted Line | arp,dotted | o=pu8:w.4,saw8:l.6,-,- v=poly ar=up,2,1/8.,.6 fa=1500,.3,.3,.6,.15 e1=.002,.5,.2,.4 e2=.002,.3,.1,.3 dly=dig,1/8,.5,.7,.35 rev=plate,.4,.35,.15
+Bass And Bells Arp | arp,rotate | o=saw16,tri2:l.8,sq16:l.8,tri4 v=cpoly ar=up,1,1/16,.45 fa=1700,.25,.3,.5,.2 e1=.001,.4,.05,.2 e2=.001,.2,.05,.15 dly=analog,1/8.,.35,.5,.2 rev=plate,.4,.35,.14
+Highest Four | arp,priority | o=saw4:l.7,pu8:w.2,-,- v=poly ar=rnd,1,1/32,.35 @arp_priority=2 fa=2600,.35,.25,.7,.1 e1=.001,.14,0,.1 dly=pp,1/8.,.5,.6,.3 rev=hall,.45,.35,.16
+Sync Ladder | arp,sync | o=saw8:l.2,saw8,-,- v=mono sx=sync,s,0,.4,lfo l1=tri,.5,0,0,1/1 ar=up,3,1/16,.5 fa=4500,.25,.1,.6,.3 e1=.001,.25,.5,.08 dly=pp,1/8.,.4,.6,.2
+Pendulum | arp,ping-pong | o=tri8,sq8:l.4,-,- v=poly ar=play,1,1/8,.5 @arp_direction=2 l2=tri,.5,0,0,1/2 m=g>pan:.8 g=tri,.5 fa=1100,.4,.35,.7,.1 e1=.002,.5,.1,.4 e2=.002,.25,.05,.2 dly=analog,1/4,.45,.45,.25 rev=plate,.45,.4,.15
+[Experimental | EXPERIMENTAL]
+Broken Compass | matrix,random | o=tri8:l.3,saw8,sq8:l.3,tri4 v=mono mx=1>2:xmod:.4 mx=3>4:ring:.8 mx=4>1:fm:.3 l1=sh,3 m=l1>o2p:.55 l3=smooth,.7 m=l3>ring:.5 fa=2500,.35,0,.5,.2 e1=.05,1,.9,.8 dly=pp,1/8.,.55,.5,.3
+Feedback Loop Garden | matrix,circular | o=tri8,tri8:s7:l.7,tri8:s12:l.5,- v=mono mx=1>2:fm:.4 mx=2>3:fm:.4 mx=3>1:fm:.4 g=tri,.05 m=g>fm:.35 fa=3000,.2,0,.5,.1 e1=.6,1,1,2 rev=hall,.7,.35,.28
+Motion Sickness | motion,pitch | o=saw8,saw8:t9,-,- v=poly mo=1/1,smooth,1,s mp=pit:.35:0,.2,-.3,.6,-.8,.3,.1,-.1 mp=cut:.5:-.5,.7,-.2,.9,-.7,.3,.6,-.9 mp=res:.4:0,1,0,1,.3,.8,0,.5 fa=900,.35,0,.5,.2 e1=.05,1,.95,.8 dly=tape,1/8.,.5,.5,.25
+Step Function | motion,step | o=pu8:w.3,saw16:l.6,-,- v=mono mo=1/2,step,1,s mp=cut:.8:-.6,.5,-.2,.8,-.9,.2,.6,-.4 mp=pwm:.7:.5,-.5,.8,-.8,.2,-.2,.9,-.9 fa=800,.5,0,.4,.3 e1=.005,.5,1,.2 dly=pp,1/8.,.4,.6,.2
+Self Playing Radio | generative,seq | o=tri4,pu8:w.25:l.5,-,- v=poly sq=1/8:0,7,12,x,3,10,x,15,-5,x,7,2,12,x,5,14 @seq_random=.45 @seq_variation=.6 @seq_direction=3 fa=1800,.4,.25,.7,.1 e1=.002,.7,.05,.8 e2=.002,.3,0,.3 dly=pp,1/8.,.6,.5,.35 rev=shim,.6,.35,.25
+Insects At Noon | noise,resonance | o=-,-,-,- nz=.6 v=poly fa=2600,.9,0,.6,0 l1=sh,13 m=l1>cutA:.35 l3=sq,19 m=l3>amp:.5 e1=.4,1,.9,1.2 @stereo_dist=1 rev=room,.5,.2,.25
+Two Filters Arguing | dual filter,fm | o=saw16,saw16:t8,-,- v=mono rt=par bl=.5 fa=300,.75,.35,.4,.3 fb=bp24,1200,.85,-.35,.4 e1=.005,1,.8,.5 e2=.3,.9,.2,.5 l2=tri,.37 m=l2>cutB:.35 l3=tri,.53 m=l3>cutA:.25
+Elastic Metal | xmod,envelope | o=tri8:l.2,tri8,tri8:l.2:s3,tri4 v=mono sx=xm,d,.2,.5,env e4=.6,1.2,0,.8 m=e4>xmod:.7 fa=4500,.15,0,.5,.1 e1=.003,2.2,.2,1 e2=.002,.5,0,.4 rev=plate,.6,.3,.25
+Clock Shop | ratchet,perc | o=sq2:l.6,tri2,-,- nz=.08 v=poly mx=1>2:ring:1 ar=rnd,2,1/16,.2 ara=1213141213114213 ax=Xx.xXx..Xxx.X.xx fa=5000,.45,.1,.4,.1 e1=.001,.05,0,.04 dly=pp,1/16.,.5,.6,.25 rev=room,.5,.2,.2
+Breathing Apparatus | noise,loop env | o=tri16:l.3,-,-,- nz=.7 v=mono fa=500,.55,0,.2,.1 e4=1.1,1.3,0,1 @env4_loop=2 m=e4>cutA:.45 m=e4>amp:.4 e1=.5,1,.8,1.5 rev=hall,.6,.4,.25
+Looped Envelope Bass | loop env,bass | o=saw16,pu16:w.3,-,- v=mono e2=.05,.18,0,.1 @env2_loop=2 @env2_sync=1 fa=350,.5,.42,.4,.4 e1=.003,.5,1,.1
+Granite Choir | xmod,choir | o=saw8:l.3,saw8,-,- v=poly sx=xm,s,.12,0 rt=par bl=.6 fa=500,.5,0,.1,.1 fb=bp12,900,.85,0,.1 l2=smooth,.8 m=l2>cutB:.12 m=l2>xmod:.1 e1=.4,1,.95,1.4 cho=ens,.4,.5,.5 rev=hall,.7,.35,.3
+Orbiting Pairs | motion,stereo | o=saw8:p-.5,sq8:p.5:l.6,-,- v=poly mo=1/2,smooth,1,s mp=st:1:-1,-.6,0,.6,1,.6,0,-.6 mp=lev:.5:.8,.2,-.4,-.9,-.4,.2,.6,1 fa=2000,.25,.1,.5,.1 e1=.02,1,.9,.7 rev=plate,.5,.35,.2
+Velocity Of Sound | velocity,sync | o=saw8:l.2,saw8,-,- v=poly sx=sx,s,0,0 m=vel>xmod:.6 m=vel>slave:.5 m=vel>cutA:.2 fa=1800,.2,.2,.5,.2 e1=.002,1,.3,.5 e2=.002,.6,.1,.4 rev=plate,.45,.35,.2
+Magnetic Field | drone,evolving | o=saw16,saw16:s7,tri8:l.4,saw16:t13 v=mono mx=1>3:ring:.6 mx=2>4:sync:.5 g=smooth,.09 m=g>o4p:.4 m=g>cutA:.25 l3=tri,.043 m=l3>resA:.35 fa=600,.45,0,.2,.25 e1=2,1,1,4 @voice_hold=1 rev=hall,.85,.4,.32
+Subharmonic Panel | sync,sub | o=tri2:l.05,saw16:s-12,saw16,sq16:l.4 v=mono mx=3>2:sync:.7 mx=1>4:xmod:.3 fa=900,.4,.3,.4,.4 e1=.004,.8,.8,.3 e2=.01,.7,.2,.3 l2=tri,.23 m=l2>sync:.5
+Morph Target | morph,wave | o=mo8:x0,mo8:x1:t5,mo4:x.5:l.4,- v=poly l2=tri,.19 m=l2>pw:.6 m=l2>o1l:-.45 m=l2>o2l:.45 fa=2400,.2,.1,.6,.1 e1=.1,1.2,.85,.9 cho=dim,.35,.5,.4 rev=hall,.5,.35,.2
+Sleep Paralysis | drone,dark | o=saw16:s-1,saw16,tri16:s6:l.5,- nz=.06 v=mono sx=xm,s,.25,0 fa=260,.6,0,.2,.3 l2=smooth,.22 m=l2>cutA:.3 m=l2>xmod:.3 e1=2.5,1,1,4 rev=hall,.9,.5,.4 dly=tape,1/2,.6,.3,.25
+Dial Up Prayer | s&h,digital | o=sq4:l.7,sq4:s7:l.5,-,- v=mono mx=1>2:ring:.6 l1=user,1,0,0,1/2 m=l1>pitch:.6 l3=sh,16 m=l3>o2p:.35 lu=0,.6,-.3,.9,-.7,.2,.8,-.9,.4,-.2,1,-1,.1,.5,-.5,.3 fa=5500,.2,0,.4,.1 e1=.003,.5,.95,.1 dly=dig,1/16.,.45,.8,.22
+Tuned Room | resonator | o=saw16:l.2,-,-,- nz=.25 v=poly rt=par bl=.5 fa=262,.86,0,1,0 fb=bp24,524,.92,0,1 e1=.002,.5,.3,1.4 rev=room,.7,.2,.35
+Elevator Glissando | motion,glide | o=saw8,saw8:t7,tri16:l.5,- v=uni u=5,.3,.8 mo=6,smooth,0 mp=pit:1:-1,-.7,-.4,-.15,0,0,0,0 mp=cut:.6:-1,-.6,-.2,.1,.4,.6,.8,1 fa=1200,.3,0,.4,.2 e1=.2,1,1,1.5 rev=hall,.7,.35,.25
+Printing Press | sequence,mechanical | o=sq8:l.4,saw16,-,- nz=.2 v=mono sx=xm,s,.4,0 sq=1/16:0!,x,0*2,x,1,0!,x,0*4,0!,x,0,-1*2,x,0!,0,x smod=.8,0,-.5,0,.4,-.8,0,.9,-.2,0,.6,-.6,0,.3,1,0 m=seq>cutA:.4 m=seq>xmod:.3 fa=1400,.4,.25,.4,.5 e1=.001,.08,0,.05 e2=.001,.06,0,.05 drv=hard,.4,.5,.6 dly=dig,1/16,.35,.6,.15
+Ice Shelf | shimmer,fm | o=tri2:l.4,tri4,-,- v=poly mx=1>2:fm:.3 l2=smooth,.5 m=l2>fm:.25 fa=7000,0,0,.4,0 e1=.02,2.5,.3,3 rev=shim,.9,.25,.5 dly=pp,1/4.,.5,.6,.2
+Wrong Kind Of Snow | noise,filter fm | o=saw16:l.4,-,-,- nz=.5 v=poly fa=1200,.7,.2,.8,.3 fb=hp24,1500,.5,.2,.8 rt=ser bl=1 m=rnd>cutA:.35 e1=.003,.4,.2,.5 e2=.002,.2,.05,.3 rev=plate,.5,.2,.25
+Counterweight | duo,opposite | o=saw8,saw8:t6,saw16,pu16:w.3 v=duo @stereo_dist=.9 rt=spl bl=.5 l2=tri,.4,0,0,1/2 m=l2>cutA:.35 m=l2>cutB:-.35 fa=900,.4,.1,.5,.2 fb=lp24,900,.4,.1,.5 e1=.01,1,.9,.4 dly=pp,1/8.,.4,.5,.2
+Tape Of The Future | tape,pitch | o=saw8,tri4:l.5,-,- v=poly e3=.001,.4,0,1.5,12 l1=smooth,2 m=l1>pitch:.13 fa=2200,.25,.2,.5,.4,.4 e1=.005,1,.5,1.5 ag=a1 dly=tape,1/4,.75,.4,.42
+Fractured Unison | unison,xmod | o=saw8:l.3,saw8,pu8:w.2:l.4,- v=uni u=8,.8,1 mx=1>2:xmod:.15 mx=2>3:ring:.5 l3=smooth,1.5 m=l3>ring:.4 fa=2400,.3,.25,.5,.3 e1=.01,1,.85,.5 e2=.05,1,.3,.5
+Slow Cooker | dual filter,motion | o=saw16,saw8:t7,sq16:l.5,- v=mono mo=12,smooth,0 mp=cut:.9:-1,-.8,-.5,-.1,.3,.6,.9,1 mp=res:.5:0,.2,.5,.9,1,.8,.4,0 mp=xm:.6:0,0,0,.2,.5,.8,1,1 sx=xm,s,0,0 fa=400,.3,0,.3,.3 e1=.02,1,1,.8 dly=pp,1/8.,.4,.5,.18
+Broken Music Box | bell,random pitch | o=tri2,tri2:s5:l.4,-,- v=poly ar=play,2,1/8,.5 m=nrnd>fine:.35 m=nrnd>pan:.8 mx=2>1:fm:.2 fa=6500,.05,0,.4,.1 e1=.001,.9,0,.8 ag=a1 dly=tape,1/8.,.5,.4,.28 rev=plate,.6,.3,.25
+Event Horizon | everything,finale | o=saw16,saw8:t9,saw16:s7:l.5,saw4:l.4 v=stack @stack_size=4 u=4,.6,1 rt=par bl=.45 fa=250,.55,.3,.3,.3 fb=bp12,700,.6,.4,.3 e2=5,3,.7,4 e1=1.8,2,1,4 mx=1>4:sync:.6 l2=tri,.07 m=l2>o4p:.5 cho=ens,.25,.5,.4 rev=shim,.85,.35,.33
