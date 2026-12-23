@@ -2,7 +2,7 @@
 
 ## Provereno
 
-Provere su pokrenute na Linux x64, g++ 13, JUCE 9.0.7.
+Provere u prvoj tabeli su pokrenute na Linux x64, g++ 13, JUCE 9.0.7. Windows provere su ispod nje.
 
 | Provera | Rezultat |
 |---|---|
@@ -14,12 +14,23 @@ Provere su pokrenute na Linux x64, g++ 13, JUCE 9.0.7.
 | CPU, najteži slučaj (8 glasova, 32 VCO-a, dva stereo filtera, svi efekti) | oko 32 % jednog jezgra |
 | CPU, mono preset | oko 1,5 % jednog jezgra |
 
+Windows x64, Visual Studio 2022, GitHub Actions ([Windows build](https://github.com/Kowloyd/riziko/actions/workflows/windows.yml), 23. 12. 2026):
+
+| Provera | Rezultat |
+|---|---|
+| VST3 i Standalone | izgrađeni |
+| `mpx_core_tests` i `mpx_integration_tests` | prolaze |
+| pluginval, strogost 10, nad gotovim VST3 | prolazi |
+| Standalone se pokreće i ostaje otvoren 12 sekundi | prolazi |
+| Instaler (Inno Setup) i prenosivi ZIP | napravljeni; sama instalacija nije isprobana |
+
 Testovi pokrivaju oblike talasa, aliasing, visinu tona, sync, ring, X-MOD, nagib i stabilnost filtera (44,1-192 kHz), envelope, LFO, svaki izvor i odredište matrice, raspodelu glasova prema tabelama iz uputstva, zaglavljene note, pedalu, MPE, tajming arpeđatora i sekvencera, vezu sa DAW-om i MIDI satom, efekte, limiter, DC, banke, A/B i vraćanje sesije.
 
 ## Nije provereno
 
-- VST3, AU i Standalone nisu kompajlirani, pa nisu isprobani ni u jednom DAW-u. Sav izvorni kod projekta jeste kompajliran, ali kroz test program.
-- Visual Studio i Xcode nisu probani.
+- Plugin nije isproban u pravom DAW-u (Ableton, FL Studio, Cubase, Reaper...), samo kroz pluginval.
+- macOS (AU, VST3) i Linux plugin nisu izgrađeni.
+- Windows fajlovi nisu digitalno potpisani.
 - Zvuk nije upoređen sa pravim instrumentom. Podešen je prema brojevima iz dokumentacije i merenjima.
 - Prozori za izbor fajla i dijalozi u interfejsu nisu isprobani ručno; funkcije iza njih jesu.
 
@@ -35,7 +46,7 @@ Testovi pokrivaju oblike talasa, aliasing, visinu tona, sync, ring, X-MOD, nagib
 
 ## Predlozi za dalje
 
-1. Izgraditi VST3 i Standalone, pa proći kroz pluginval i bar dva DAW-a.
+1. Isprobati VST3 u bar dva DAW-a i izgraditi macOS verziju.
 2. Uporediti filter i X-MOD sa snimcima pravog instrumenta i doterati konstante u `ClassicLadder.h`.
 3. SIMD obrada levog i desnog kanala filtera, za manji CPU.
 4. Prevlačenje MIDI obrasca iz sekvencera pravo u DAW.

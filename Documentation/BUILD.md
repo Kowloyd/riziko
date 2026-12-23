@@ -1,6 +1,10 @@
 # Građenje
 
-Plugin binarni fajlovi nisu napravljeni: po tački 24 specifikacije to čeka odobrenje. Ovde je sve što je za to potrebno.
+## Windows, bez instaliranja alata
+
+GitHub sam gradi Windows verziju kad se promeni kod, a može i ručno: [Windows build](https://github.com/Kowloyd/riziko/actions/workflows/windows.yml) -> Run workflow. Gotovi fajlovi su na dnu stranice završenog builda, pod Artifacts (`MonoPolyX-Windows-x64`), i čuvaju se 90 dana. Za preuzimanje treba biti prijavljen na GitHub.
+
+Unutra su instaler i prenosivi ZIP. Instaler nije digitalno potpisan, pa Windows SmartScreen može da prikaže upozorenje.
 
 ## Alati
 

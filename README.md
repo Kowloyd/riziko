@@ -10,7 +10,11 @@ DSP jezgro (`mpx_core`) ne zavisi ni od čega: ni od JUCE-a, ni od operativnog s
 - [Šta je urađeno, šta je provereno, šta su ograničenja](Documentation/STATUS.md)
 - [Spisak svih parametara](Documentation/PARAMETRI.md)
 
-## Najkraći put
+## Windows verzija
+
+Instaler i ZIP: [Windows build](https://github.com/Kowloyd/riziko/actions/workflows/windows.yml) -> poslednji uspešan build -> Artifacts. Zvučni primeri su u folderu `Audio`.
+
+## Testovi na svom računaru
 
 ```
 cmake -S . -B build -DMPX_BUILD_PLUGIN=OFF
@@ -18,7 +22,7 @@ cmake --build build --config Release
 ctest --test-dir build -C Release --output-on-failure
 ```
 
-Ovo gradi i pušta testove zvuka, bez JUCE-a i bez plugina. Komande za plugin su u `Documentation/BUILD.md`.
+Ovo gradi i pušta testove zvuka, bez JUCE-a i bez plugina. Uputstvo za plugin je u `Documentation/BUILD.md`.
 
 ## Licence
 
