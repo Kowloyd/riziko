@@ -1,6 +1,13 @@
 cmake_minimum_required (VERSION 3.22)
 project (MonoPolyX VERSION 1.0.0 LANGUAGES C CXX)
 
+if (MSVC)
+    # static runtime: the plug-in needs no Visual C++ redistributable
+    set (CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
+    add_compile_options (/utf-8 /bigobj)
+    add_compile_definitions (_USE_MATH_DEFINES NOMINMAX)
+endif()
+
 set (CMAKE_CXX_STANDARD 17)
 set (CMAKE_CXX_STANDARD_REQUIRED ON)
 set (CMAKE_CXX_EXTENSIONS OFF)
